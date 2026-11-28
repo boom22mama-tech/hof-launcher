@@ -1,0 +1,137 @@
+{
+  "mods": [
+    {
+      "id": "soupvisual",
+      "name": "SoupVisual",
+      "ver": "3.2.0",
+      "type": "visual",
+      "tone": "#ff8a3d",
+      "tags": [
+        "Visual",
+        "Fabric"
+      ],
+      "size": "8,47 МБ",
+      "mcVersion": "1.21.4",
+      "versions": [
+        {
+          "mc": "1.21.4",
+          "ver": "3.2.0",
+          "size": "8,47 МБ",
+          "url": "https://cdn.modrinth.com/data/qfOSDn7T/versions/Jy3jbHiL/SoupVisuals-3.2.0.jar"
+        },
+        {
+          "mc": "1.21.11",
+          "ver": "3.2.0",
+          "size": "8,52 МБ",
+          "url": "https://cdn.modrinth.com/data/qfOSDn7T/versions/RVTpjFL6/SoupVisuals-1.21.11-3.2.0.jar"
+        },
+        {
+          "mc": "26.1",
+          "ver": "3.2.1",
+          "size": "8,52 МБ",
+          "url": "https://cdn.modrinth.com/data/qfOSDn7T/versions/IB63uS6o/SoupVisuals-26.1-3.2.1.jar"
+        }
+      ],
+      "modrinth": "https://modrinth.com/mod/soup-api",
+      "desc": "PvP-визуал для Fabric: подсветка, траектории и чистый интерфейс.",
+      "bullets": [
+        "Работает на Fabric 1.21.4",
+        "Настройки в игре",
+        "Скачивается прямо из лаунчера"
+      ],
+      "cfgs": []
+    },
+    {
+      "id": "wexside",
+      "name": "Wexside",
+      "ver": "1.16.5",
+      "type": "cheat",
+      "tone": "#7c5cff",
+      "tags": [
+        "Клиент",
+        "Портативный"
+      ],
+      "size": "443 МБ",
+      "kind": "portable",
+      "archiveUrl": "https://github.com/boom22mama-tech/hof-launcher/releases/download/v1/wexside.rar",
+      "mcVersion": "1.16.5",
+      "versions": [],
+      "desc": "Портативный клиент со своим Java и библиотеками: ставится из архива и запускается через start.bat.",
+      "bullets": [
+        "Java и библиотеки внутри архива",
+        "Запуск кнопкой из лаунчера",
+        "Место занимает только после установки"
+      ],
+      "cfgs": []
+    },
+    {
+      "id": "celestial",
+      "name": "Celestial",
+      "ver": "1.16",
+      "type": "cheat",
+      "tone": "#ffd166",
+      "tags": [
+        "Клиент",
+        "Портативный"
+      ],
+      "size": "567 МБ",
+      "kind": "portable",
+      "archiveUrl": "https://github.com/boom22mama-tech/hof-launcher/releases/download/v1/Celestial.rar",
+      "mcVersion": "1.16",
+      "versions": [],
+      "desc": "Портативный клиент со своим JDK и библиотеками: скачивается, распаковывается и запускается через start.bat.",
+      "bullets": [
+        "Свой JDK внутри архива",
+        "Запуск кнопкой из лаунчера",
+        "Место занимает только после установки"
+      ],
+      "cfgs": []
+    },
+    {
+      "id": "monoton",
+      "name": "Monoton",
+      "ver": "1.16.5",
+      "type": "cheat",
+      "tone": "#9be15d",
+      "tags": [
+        "Клиент",
+        "Портативный"
+      ],
+      "size": "142 МБ",
+      "kind": "portable",
+      "archiveUrl": "https://github.com/boom22mama-tech/hof-launcher/releases/download/v1/MonotonCrack.zip",
+      "mcVersion": "1.16.5",
+      "versions": [],
+      "desc": "Портативный клиент на 1.16.5: свой client.jar и библиотеки, запуск через start.bat.",
+      "bullets": [
+        "Java берётся из системы",
+        "Запуск кнопкой из лаунчера",
+        "Место занимает только после установки"
+      ],
+      "cfgs": []
+    },
+    {
+      "id": "nursultan",
+      "name": "Nursultan",
+      "ver": "1.21.11",
+      "type": "cheat",
+      "tone": "#4dd0e1",
+      "tags": [
+        "Клиент",
+        "Портативный"
+      ],
+      "size": "780 МБ",
+      "kind": "portable",
+      "archiveUrl": "https://github.com/boom22mama-tech/hof-launcher/releases/download/v1/Nursultan.zip",
+      "mcVersion": "1.21.11",
+      "versions": [],
+      "desc": "Портативный клиент 1.21.11 со своим runtime Java 25 и ассетами, запуск через start.bat.",
+      "bullets": [
+        "Свой runtime Java 25",
+        "Ассеты и версии внутри",
+        "Запуск кнопкой из лаунчера"
+      ],
+      "cfgs": []
+    }
+  ]
+}
