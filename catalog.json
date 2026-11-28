@@ -53,7 +53,7 @@
       ],
       "size": "443 МБ",
       "kind": "portable",
-      "archiveUrl": "https://github.com/boom22mama-tech/hof-launcher/releases/download/v1/wexside.rar",
+      "archiveUrl": "file:wexside.rar",
       "mcVersion": "1.16.5",
       "versions": [],
       "desc": "Портативный клиент со своим Java и библиотеками: ставится из архива и запускается через start.bat.",
@@ -76,7 +76,7 @@
       ],
       "size": "567 МБ",
       "kind": "portable",
-      "archiveUrl": "https://github.com/boom22mama-tech/hof-launcher/releases/download/v1/Celestial.rar",
+      "archiveUrl": "file:Celestial.rar",
       "mcVersion": "1.16",
       "versions": [],
       "desc": "Портативный клиент со своим JDK и библиотеками: скачивается, распаковывается и запускается через start.bat.",
@@ -99,7 +99,7 @@
       ],
       "size": "142 МБ",
       "kind": "portable",
-      "archiveUrl": "https://github.com/boom22mama-tech/hof-launcher/releases/download/v1/MonotonCrack.zip",
+      "archiveUrl": "file:MonotonCrack.zip",
       "mcVersion": "1.16.5",
       "versions": [],
       "desc": "Портативный клиент на 1.16.5: свой client.jar и библиотеки, запуск через start.bat.",
@@ -122,7 +122,7 @@
       ],
       "size": "780 МБ",
       "kind": "portable",
-      "archiveUrl": "https://github.com/boom22mama-tech/hof-launcher/releases/download/v1/Nursultan.zip",
+      "archiveUrl": "file:Nursultan.zip",
       "mcVersion": "1.21.11",
       "versions": [],
       "desc": "Портативный клиент 1.21.11 со своим runtime Java 25 и ассетами, запуск через start.bat.",
@@ -130,6 +130,174 @@
         "Свой runtime Java 25",
         "Ассеты и версии внутри",
         "Запуск кнопкой из лаунчера"
+      ],
+      "cfgs": []
+    },
+    {
+      "id": "monday",
+      "name": "MondayClient",
+      "ver": "1.0.0",
+      "type": "cheat",
+      "tone": "#8b7cff",
+      "tags": [
+        "Клиент",
+        "Fabric"
+      ],
+      "size": "20,1 МБ",
+      "mcVersion": "1.21.4",
+      "versions": [
+        {
+          "mc": "1.21.4",
+          "ver": "1.0.0",
+          "size": "20,1 МБ",
+          "url": "https://github.com/boom22mama-tech/hof-launcher/releases/download/v1/MondayClient-1.0.jar"
+        }
+      ],
+      "desc": "MondayClient — чит-клиент на Fabric 1.21.4 с набором модулей.",
+      "bullets": [
+        "Fabric 1.21.4",
+        "Ставится в mods",
+        "Настройки в игре"
+      ],
+      "cfgs": []
+    },
+    {
+      "id": "mykvador",
+      "name": "Mykvador",
+      "ver": "0.0.9",
+      "type": "cheat",
+      "tone": "#e879f9",
+      "tags": [
+        "Клиент",
+        "Fabric"
+      ],
+      "size": "9,5 МБ",
+      "mcVersion": "1.21.11",
+      "versions": [
+        {
+          "mc": "1.21.11",
+          "ver": "0.0.9",
+          "size": "9,5 МБ",
+          "url": "https://github.com/boom22mama-tech/hof-launcher/releases/download/v1/mykvador-0.0.9%2B1.21.11.jar"
+        }
+      ],
+      "desc": "Mykvador — клиент для Fabric 1.21.11.",
+      "bullets": [
+        "Fabric 1.21.11",
+        "Ставится в mods",
+        "Нужен Fabric API"
+      ],
+      "cfgs": []
+    },
+    {
+      "id": "neptune",
+      "name": "Neptune",
+      "ver": "38.1.5",
+      "type": "cheat",
+      "tone": "#38bdf8",
+      "tags": [
+        "Клиент",
+        "Fabric"
+      ],
+      "size": "117,3 МБ",
+      "mcVersion": "1.21.11",
+      "versions": [
+        {
+          "mc": "1.21.11",
+          "ver": "38.1.5",
+          "size": "117,3 МБ",
+          "url": "https://github.com/boom22mama-tech/hof-launcher/releases/download/v1/Neptune-client.jar"
+        }
+      ],
+      "desc": "Neptune — крупный клиент на Fabric 1.21.11 со скриптами и модулями.",
+      "bullets": [
+        "Fabric 1.21.11",
+        "Скрипты Lua внутри",
+        "Ставится в mods"
+      ],
+      "cfgs": []
+    },
+    {
+      "id": "decide",
+      "name": "DecideVisuals",
+      "ver": "1.0",
+      "type": "visual",
+      "tone": "#4ade80",
+      "tags": [
+        "Visual",
+        "Fabric"
+      ],
+      "size": "98,8 МБ",
+      "mcVersion": "1.21.11",
+      "versions": [
+        {
+          "mc": "1.21.11",
+          "ver": "1.0",
+          "size": "98,8 МБ",
+          "url": "https://github.com/boom22mama-tech/hof-launcher/releases/download/v1/DecideVisuals-1.0.jar"
+        }
+      ],
+      "desc": "DecideVisuals — визуальный мод на Fabric 1.21.11.",
+      "bullets": [
+        "Fabric 1.21.11",
+        "Только визуал",
+        "Ставится в mods"
+      ],
+      "cfgs": []
+    },
+    {
+      "id": "santa",
+      "name": "SantaClient",
+      "ver": "1.0 beta",
+      "type": "cheat",
+      "tone": "#f87171",
+      "tags": [
+        "Клиент",
+        "Fabric"
+      ],
+      "size": "41,8 МБ",
+      "mcVersion": "1.21.11",
+      "versions": [
+        {
+          "mc": "1.21.11",
+          "ver": "1.0 beta",
+          "size": "41,8 МБ",
+          "url": "https://github.com/boom22mama-tech/hof-launcher/releases/download/v1/santaclient.jar"
+        }
+      ],
+      "desc": "SantaClient — клиент на Fabric 1.21.11 (beta).",
+      "bullets": [
+        "Fabric 1.21.11",
+        "Бета-версия",
+        "Ставится в mods"
+      ],
+      "cfgs": []
+    },
+    {
+      "id": "flower",
+      "name": "Flower",
+      "ver": "1.0",
+      "type": "visual",
+      "tone": "#fbbf24",
+      "tags": [
+        "Visual",
+        "Fabric"
+      ],
+      "size": "41,4 МБ",
+      "mcVersion": "1.21.11",
+      "versions": [
+        {
+          "mc": "1.21.11",
+          "ver": "1.0",
+          "size": "41,4 МБ",
+          "url": "https://github.com/boom22mama-tech/hof-launcher/releases/download/v1/flower-normalized.jar"
+        }
+      ],
+      "desc": "Flower — визуал на Fabric 1.21.11.",
+      "bullets": [
+        "Fabric 1.21.11",
+        "Только визуал",
+        "Fabric API добавится сам"
       ],
       "cfgs": []
     }
