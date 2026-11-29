@@ -62,7 +62,8 @@
         "Запуск кнопкой из лаунчера",
         "Место занимает только после установки"
       ],
-      "cfgs": []
+      "cfgs": [],
+      "image": "https://raw.githubusercontent.com/boom22mama-tech/hof-launcher/main/images/wexside.svg"
     },
     {
       "id": "celestial",
