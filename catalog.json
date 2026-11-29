@@ -165,10 +165,10 @@
       "id": "mykvador",
       "name": "Mykvador",
       "ver": "0.0.9",
-      "type": "cheat",
+      "type": "visual",
       "tone": "#e879f9",
       "tags": [
-        "Клиент",
+        "Visual",
         "Fabric"
       ],
       "size": "9,5 МБ",
@@ -181,7 +181,7 @@
           "url": "https://github.com/boom22mama-tech/hof-launcher/releases/download/v1/mykvador-0.0.9%2B1.21.11.jar"
         }
       ],
-      "desc": "Mykvador — клиент для Fabric 1.21.11.",
+      "desc": "Mykvador — визуальный мод на Fabric 1.21.11.",
       "bullets": [
         "Fabric 1.21.11",
         "Ставится в mods",
